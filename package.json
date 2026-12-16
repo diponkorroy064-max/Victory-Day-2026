@@ -1,0 +1,12 @@
+{
+  "name": "national-anthem-player",
+  "version": "1.0.0",
+  "description": "Synchronized Bangladesh National Anthem web player with Gemini word-level timestamps.",
+  "scripts": {
+    "sync": "node sync-gemini.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^3.10.0"
+  }
+}

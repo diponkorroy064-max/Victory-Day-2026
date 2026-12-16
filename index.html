@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>জাতীয় সংগীত</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section class="flag-banner" aria-label="National Anthem header">
+      <div class="flag-bg" aria-hidden="true">
+        <canvas id="flag-canvas" class="flag-canvas"></canvas>
+        <div class="flag-scrim"></div>
+      </div>
+
+      <header class="hero">
+        <h1 id="anthem-title">জাতীয় সংগীত</h1>
+        <p class="subtitle">National Anthem</p>
+      </header>
+
+      <div class="controls-row" role="group" aria-label="Playback controls">
+        <button id="play-btn" type="button" class="btn btn-primary">Play</button>
+        <button id="stop-btn" type="button" class="btn btn-secondary" disabled>Stop</button>
+      </div>
+    </section>
+
+    <section class="console-card" aria-label="Console panel">
+      <div class="console-header">
+        <span class="dot dot-red" aria-hidden="true"></span>
+        <span class="dot dot-yellow" aria-hidden="true"></span>
+        <span class="dot dot-green" aria-hidden="true"></span>
+        <span class="console-title">Console</span>
+      </div>
+      <div id="console-output" class="console-body" role="log" aria-live="polite">
+        <div class="console-line muted">Upcomming National Anthem...</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="anthem-data.js"></script>
+  <script src="flag-wave.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

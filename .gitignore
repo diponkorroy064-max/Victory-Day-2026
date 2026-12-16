@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Environment variables (API keys)
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+config.bat
