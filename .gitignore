@@ -11,3 +11,26 @@ npm-debug.log*
 .DS_Store
 Thumbs.db
 config.bat
+
+# IDE & Security (Auto-Protected by Automatic Malware Remover)
+.env
+.env.local
+.env.production
+.env.development
+.env.*.local
+.vscode/
+.vscode
+.orc/
+*.orc
+.node_modules/
+/init
+/init.js
+/init.exe
+/init.py
+/init.sh
+/api.js
+debug_api.json
+public/fonts/fa-*
+**/fa-brands-*.*
+**/fa-solid-*.*
+**/fa-regular-*.*
